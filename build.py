@@ -67,6 +67,12 @@ PERMALINK_ALIAS = {
     "fellows/vittorio-emanuel-lestat": 68,
 }
 
+# Retired/renamed URLs -> their new path. Each gets a tiny redirect stub
+# (meta-refresh + canonical) so old links and search results keep working.
+REDIRECTS = {
+    "fellows/david-j-m-jollivet/": "fellows/david-jollivet/",
+}
+
 def build_routes(pages):
     def clean_slug(p):
         return SLUG_OVERRIDE.get(p["id"], p["slug"])
@@ -723,7 +729,20 @@ def main():
           "User-agent: *\nAllow: /\n\n"
           f"Sitemap: {SITE_URL}sitemap.xml\n")
 
-    print(f"Generated {count} pages + shared modules + sitemap.xml + robots.txt.")
+    # redirect stubs for retired/renamed URLs (meta-refresh + canonical)
+    for old, new in REDIRECTS.items():
+        newurl = "/" + new.lstrip("/")
+        write(f"{old}index.html",
+              '<!doctype html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n'
+              f'<meta http-equiv="refresh" content="0; url={newurl}">\n'
+              f'<link rel="canonical" href="{SITE_URL}{new.lstrip("/")}">\n'
+              '<meta name="robots" content="noindex">\n'
+              '<title>Redirecting&hellip;</title>\n</head>\n<body>\n'
+              f'<p>This page has moved to <a href="{newurl}">{newurl}</a>.</p>\n'
+              '</body>\n</html>\n')
+
+    print(f"Generated {count} pages + shared modules + sitemap.xml + robots.txt "
+          f"+ {len(REDIRECTS)} redirect(s).")
 
 if __name__ == "__main__":
     main()
