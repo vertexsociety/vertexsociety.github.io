@@ -24,7 +24,9 @@ SITE_URL = "https://vertexsociety.github.io/"
 # 1. Parse the export
 # ----------------------------------------------------------------------------
 def load_export():
-    xmls = glob.glob(os.path.join(ROOT, "*.xml"))
+    # ignore generated .xml artifacts (e.g. sitemap.xml) so only the WXR export is read
+    xmls = [x for x in glob.glob(os.path.join(ROOT, "*.xml"))
+            if os.path.basename(x) != "sitemap.xml"]
     assert xmls, "No WordPress export .xml found in repo root"
     xml = max(xmls, key=os.path.getmtime)
     data = open(xml, encoding="utf-8").read()
