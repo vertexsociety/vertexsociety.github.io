@@ -6,27 +6,28 @@
 <title>Dedication — Vertex Society</title>
 <meta name="description" content="Fellows Society For Exceptionally And Profoundly Gifted">
 <meta name="google-site-verification" content="3PKZuE2sKOJobYjLxjf2e5FkToGl0DOKR3hJTSYNs-c" />
-<link rel="icon" href="/assets/img/logo.png">
-<link rel="stylesheet" href="/assets/css/fonts.css">
-<link rel="stylesheet" href="/assets/css/style.css">
+<link rel="icon" href="/assets/img/logo.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/img/touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&display=swap">
+<link rel="stylesheet" href="/assets/css/site.css?v=187332d8">
+<link rel="stylesheet" href="/assets/css/inner.css?v=01179d5b">
 </head>
-<body>
+<body class="inner">
 <a class="skip" href="#main">Skip to content</a>
-<div data-include="/assets/partials/header.html"></div>
-<section class="banner" style="background-image:url(/assets/img/skyline.jpg)">
-  <div class="container banner-inner">
-    <p class="kicker">Vertex Society</p>
-    <h1>Dedication</h1>
-  </div>
-</section>
+<header><div class="in">
+<a class="brand" href="/"><svg viewBox="0 0 30 30" aria-hidden="true"><path d="M15 2 1 27h14z" fill="#15498c"/><path d="M15 2l14 25H15z" fill="#f2b530"/><circle cx="15" cy="4" r="4" fill="#c9331f"/></svg>Vertex Society</a>
+<button class="menu" id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav" aria-label="Main"><a href="/">Home</a><a href="/about/">About</a><a href="/admission/">Admission</a><a href="/fellows/">Fellows</a><a href="/tests/">Tests</a><a href="/about/contact/">Contact</a></nav>
+</div></header>
 <main id="main">
-<div class="prose">
-<p>This society is dedicated to every individual that has ever contributed to the advance of knowledge and betterment of human conditions, and to every knowledge seeker that is yet to do so.</p>
-
-<p><a href="/fellows/stephan-w-d/"><em>Vertex Society Founder</em></a> <em>(2006)</em></p>
-</div>
+<section class="ded solo"><div class="in"><div><h1>Dedication</h1><p>This society is dedicated to every individual that has ever contributed to the advance of knowledge and betterment of human conditions, and to every knowledge seeker that is yet to do so.</p><small><a href="/fellows/stephan-w-d/">Vertex Society Founder</a> (2006)</small></div><figure class="atl"><svg class="bearers" viewBox="20 60 1010 1100" role="img" aria-label="Stone sculpture of seated figures carrying a globe on their shoulders"><image href="/assets/img/statue-photo.webp" width="1050" height="1400"/></svg><figcaption>Rooftop Atlases, former Yugoslav Bank, 1923<br>Republic Square, Belgrade. <a href="https://en.wikipedia.org/wiki/Republic_Square_(Belgrade)#Jugoexport_building">About the building</a></figcaption></figure></div></section>
 </main>
-<div data-include="/assets/partials/footer.html"></div>
-<script src="/assets/js/include.js" defer></script>
+<footer><div class="in"><p class="motto" lang="la">Felix qui potest rerum cognoscere causas.</p><p>Fortunate is he, who is able to know the causes of things.</p>
+<div class="ft"><p>© 2006–<span id="yr">2026</span> Vertex Society.<br>An International Nonprofit Association.</p>
+<ul><li><a href="/about/">About</a></li><li><a href="/admission/">Admission</a></li><li><a href="/fellows/">Fellows</a></li><li><a href="/tests/">Tests</a></li><li><a href="/about/contact/">Contact</a></li><li><a href="/dedication/">Dedication</a></li><li><a href="/about/faq/">FAQ</a></li><li><a href="/fellows/distinguished-fellows-selection/">Distinguished Fellows Selection</a></li></ul></div></div></footer>
+
+<script>document.getElementById('yr').textContent=new Date().getFullYear();document.getElementById('menu').onclick=e=>e.currentTarget.setAttribute('aria-expanded',document.getElementById('nav').classList.toggle('open'))</script>
 </body>
 </html>

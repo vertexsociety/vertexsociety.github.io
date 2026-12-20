@@ -6,54 +6,34 @@
 <title>Contact — Vertex Society</title>
 <meta name="description" content="Fellows Society For Exceptionally And Profoundly Gifted">
 <meta name="google-site-verification" content="3PKZuE2sKOJobYjLxjf2e5FkToGl0DOKR3hJTSYNs-c" />
-<link rel="icon" href="/assets/img/logo.png">
-<link rel="stylesheet" href="/assets/css/fonts.css">
-<link rel="stylesheet" href="/assets/css/style.css">
+<link rel="icon" href="/assets/img/logo.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/img/touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&display=swap">
+<link rel="stylesheet" href="/assets/css/site.css?v=187332d8">
+<link rel="stylesheet" href="/assets/css/inner.css?v=01179d5b">
 </head>
-<body>
+<body class="inner">
 <a class="skip" href="#main">Skip to content</a>
-<div data-include="/assets/partials/header.html"></div>
-<section class="banner" style="background-image:url(/assets/img/skyline.jpg)">
-  <div class="container banner-inner">
-    <p class="kicker">Vertex Society</p>
-    <h1>Contact</h1>
-  </div>
-</section>
+<header><div class="in">
+<a class="brand" href="/"><svg viewBox="0 0 30 30" aria-hidden="true"><path d="M15 2 1 27h14z" fill="#15498c"/><path d="M15 2l14 25H15z" fill="#f2b530"/><circle cx="15" cy="4" r="4" fill="#c9331f"/></svg>Vertex Society</a>
+<button class="menu" id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav" aria-label="Main"><a href="/">Home</a><a href="/about/">About</a><a href="/admission/">Admission</a><a href="/fellows/">Fellows</a><a href="/tests/">Tests</a><a href="/about/contact/" aria-current="page">Contact</a></nav>
+</div></header>
 <main id="main">
-<div class="prose">
-<p>Use the form below to send any comments or inquiries that you have.<br>
-For membership application, please go to <a href="/admission/application/">this page</a> instead.</p>
-    <form class="vx-form" action="https://docs.google.com/forms/d/e/1FAIpQLSej9BYeT4hY6nbBbjI4tOO0_I7XOQP3R3_8WQAIQHJ-NUfXqg/formResponse" method="POST"
-          target="gform_target_contact" onsubmit="this.dataset.sent='1';">
-    <div class="field">
-      <label for="f_contact_name">Name <span class="req">*</span></label>
-      <input id="f_contact_name" type="text" name="entry.1226186745" required>
-    </div>
-    <div class="field">
-      <label for="f_contact_email">Email <span class="req">*</span></label>
-      <input id="f_contact_email" type="email" name="entry.773623361" required>
-    </div>
-    <div class="field">
-      <label for="f_contact_your_message">Your Message <span class="req">*</span></label>
-      <textarea id="f_contact_your_message" name="entry.1172621546" rows="5" required></textarea>
-    </div>
-      <div class="field">
-        <button type="submit">Submit</button>
-      </div>
-      <p class="form-note"><span class="req">*</span> required</p>
-    </form>
-    <iframe name="gform_target_contact" style="display:none" title="hidden"
-            onload="var f=document.querySelector('form[target=&quot;gform_target_contact&quot;]');
-                    if(f&&f.dataset.sent){f.style.display='none';
-                    document.getElementById('thanks_contact').style.display='block';}"></iframe>
-    <div id="thanks_contact" class="form-thanks" style="display:none">
-      <h2>Thank you</h2>
-      <p>Your submission has been received. You will be contacted shortly.</p>
-    </div>
-
-</div>
+<section class="ph blue"><div class="in"><div class="pt"><h1>Contact</h1><p>Use the form below to send any comments or inquiries that you have. For membership application, please go to <a href="/admission/application/">this page</a> instead.</p></div><div class="fig"><svg viewBox="0 0 360 360" aria-hidden="true"><path d="M180,180L307.2,259.5A150,150 0 0 0 307.2,100.5z" fill="#f2b530"/><path d="M180,180L52.8,100.5A150,150 0 0 0 52.8,259.5z" fill="#f2b530"/><path d="M180,180L307.2,100.5A150,150 0 0 0 52.8,100.5z" fill="#e2553f"/><path d="M180,180L52.8,259.5A150,150 0 0 0 307.2,259.5z" fill="#e2553f"/><path d="M329.3 86.7L30.7 273.3M329.3 273.3L30.7 86.7" stroke="#fff" stroke-width="6"/></svg></div></div></section><section class="sec formsec"><div class="in"><form class="vx" action="https://docs.google.com/forms/d/e/1FAIpQLSej9BYeT4hY6nbBbjI4tOO0_I7XOQP3R3_8WQAIQHJ-NUfXqg/formResponse" method="POST" target="gform_target"><fieldset><legend>Your message</legend><div class="fs"><div class="field"><label for="f_contact_name">Name <span class="req" aria-hidden="true">*</span></label>
+      <input id="f_contact_name" type="text" name="entry.1226186745" required></div><div class="field"><label for="f_contact_email">Email <span class="req" aria-hidden="true">*</span></label>
+      <input id="f_contact_email" type="email" name="entry.773623361" required></div><div class="field wide"><label for="f_contact_your_message">Your Message <span class="req" aria-hidden="true">*</span></label>
+      <textarea id="f_contact_your_message" name="entry.1172621546" rows="5" required></textarea></div></div></fieldset><p class="send"><button class="btn k" type="submit">Submit</button><span><span class="req">*</span> required</span></p></form>
+<iframe name="gform_target" hidden title="hidden"></iframe>
+<div class="thanks" tabindex="-1" hidden><h2>Thank you</h2> <p>Your submission has been received. You will be contacted shortly.</p></div>
+<script>{const f=document.querySelector('form.vx'),t=document.querySelector('.thanks');let sent=false;f.addEventListener('submit',()=>{sent=true});document.querySelector('iframe[name=gform_target]').addEventListener('load',()=>{if(sent){f.hidden=true;t.hidden=false;t.focus()}})}</script></div></section>
 </main>
-<div data-include="/assets/partials/footer.html"></div>
-<script src="/assets/js/include.js" defer></script>
+<footer><div class="in"><p class="motto" lang="la">Felix qui potest rerum cognoscere causas.</p><p>Fortunate is he, who is able to know the causes of things.</p>
+<div class="ft"><p>© 2006–<span id="yr">2026</span> Vertex Society.<br>An International Nonprofit Association.</p>
+<ul><li><a href="/about/">About</a></li><li><a href="/admission/">Admission</a></li><li><a href="/fellows/">Fellows</a></li><li><a href="/tests/">Tests</a></li><li><a href="/about/contact/">Contact</a></li><li><a href="/dedication/">Dedication</a></li><li><a href="/about/faq/">FAQ</a></li><li><a href="/fellows/distinguished-fellows-selection/">Distinguished Fellows Selection</a></li></ul></div></div></footer>
+
+<script>document.getElementById('yr').textContent=new Date().getFullYear();document.getElementById('menu').onclick=e=>e.currentTarget.setAttribute('aria-expanded',document.getElementById('nav').classList.toggle('open'))</script>
 </body>
 </html>
