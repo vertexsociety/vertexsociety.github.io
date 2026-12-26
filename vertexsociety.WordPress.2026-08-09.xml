@@ -537,6 +537,7 @@ For any of the <a href="/tests">listed admission tests</a> which have been disco
 <li><a href="/fellows/veronica-palladino/">Veronica Palladino</a> / Italian / Italy</li>
 <li><a href="https://vertexsociety.wordpress.com/fellows/olivier-r/">Olivier R.</a> / French / France</li>
 <li><a href="https://vertexsociety.wordpress.com/fellows/didier-jacquet/">Didier Jacquet</a> / French / France</li>
+<li><a href="/fellows/livio-dal-bosco/">Livio Dal Bosco</a> / Italian / Italy</li>
 </ol>
 
 <!-- wp:paragraph -->
@@ -8835,6 +8836,64 @@ Astronomy
 		<wp:meta_key><![CDATA[_import_original_post_id]]></wp:meta_key>
 		<wp:meta_value><![CDATA[861]]></wp:meta_value>
 		</wp:postmeta>
+							</item>
+	<item>
+		<title><![CDATA[Livio Dal Bosco]]></title>
+		<link>https://vertexsociety.wordpress.com/fellows/livio-dal-bosco/</link>
+		<pubDate>Fri, 25 Dec 2026 12:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[stephanwagnerd]]></dc:creator>
+		<guid isPermaLink="false">https://vertexsociety.wordpress.com/?page_id=890</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:paragraph -->
+<p><strong>born:</strong><br>1964</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>from:</strong><br>Italy</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>first spoken language:</strong><br>Italian</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>education:</strong><br>Master’s degree</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>occupation:</strong><br>General Manager</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>bio:</strong></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>interests:</strong><br>Mathematics, astronomy, philosophy, biology, psychology and classical music</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>societies:</strong></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>url:</strong></p>
+<!-- /wp:paragraph -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>890</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-25 12:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-25 12:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-25 12:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-25 12:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[livio-dal-bosco]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>32</wp:post_parent>
+		<wp:menu_order>40</wp:menu_order>
+		<wp:post_type><![CDATA[page]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
 							</item>
 				</channel>
 </rss>
